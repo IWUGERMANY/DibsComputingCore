@@ -1,0 +1,11 @@
+test_decisions_never_select_a_mode_with_opposite_temperature_difference (test_fractional_setpoint_control.SetpointControlTests.test_decisions_never_select_a_mode_with_opposite_temperature_difference) ... ok
+test_equality_and_numerical_tolerance (test_fractional_setpoint_control.SetpointControlTests.test_equality_and_numerical_tolerance) ... ok
+test_fractional_false_heating_and_cooling_regressions (test_fractional_setpoint_control.SetpointControlTests.test_fractional_false_heating_and_cooling_regressions) ... ok
+test_import_is_repository_source (test_fractional_setpoint_control.SetpointControlTests.test_import_is_repository_source) ... ok
+test_integer_threshold_has_no_artificial_rounding_deadband (test_fractional_setpoint_control.SetpointControlTests.test_integer_threshold_has_no_artificial_rounding_deadband) ... ok
+test_real_rc_solver_preserves_demand_signs (test_fractional_setpoint_control.SetpointControlTests.test_real_rc_solver_preserves_demand_signs) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
